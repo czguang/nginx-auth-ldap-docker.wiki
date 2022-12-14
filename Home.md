@@ -3,7 +3,7 @@ This is the Git repo which fork from [official nginx](https://registry.hub.docke
 
 ## Build
 
-```
+``` bash
 $ cd modules
 $ docker build --build-arg ENABLED_MODULES="auth_ldap" -t my-nginx-with-ldap-auth .
 ```
@@ -16,7 +16,7 @@ instead, add `-f Dockerfile.alpine` to the command line(and replace libldap-dev 
 
 Load ngx_http_auth_ldap_module.so in file nginx.conf.
 
-```
+``` nginx
 user  nginx;
 worker_processes  auto;
 
